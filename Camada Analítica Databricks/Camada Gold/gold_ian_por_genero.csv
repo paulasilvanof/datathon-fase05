@@ -1,0 +1,25 @@
+ano_referencia,genero_gold,nivel_defasagem_gold,quantidade_alunos,defasagem_media,total_alunos_grupo,percentual_alunos
+2022,Feminino,Em fase,142,0.08,457,31.07
+2022,Feminino,Moderada,301,-1.27,457,65.86
+2022,Feminino,Severa,14,-3.36,457,3.06
+2022,Masculino,Em fase,117,0.03,403,29.03
+2022,Masculino,Moderada,272,-1.31,403,67.49
+2022,Masculino,Severa,14,-3.07,403,3.47
+2023,Feminino,Em fase,274,0.12,546,50.18
+2023,Feminino,Moderada,265,-1.24,546,48.53
+2023,Feminino,Severa,7,-3.14,546,1.28
+2023,Masculino,Em fase,188,0.07,468,40.17
+2023,Masculino,Moderada,273,-1.25,468,58.33
+2023,Masculino,Severa,7,-3.0,468,1.5
+2024,Feminino,Em fase,349,0.21,623,56.02
+2024,Feminino,Moderada,272,-1.15,623,43.66
+2024,Feminino,Severa,2,-3.0,623,0.32
+2024,Masculino,Em fase,273,0.3,533,51.22
+2024,Masculino,Moderada,259,-1.19,533,48.59
+2024,Masculino,Severa,1,-3.0,533,0.19
+2025,Feminino,Em fase,243,0.25,566,42.93
+2025,Feminino,Moderada,284,-1.4,566,50.18
+2025,Feminino,Severa,39,-3.18,566,6.89
+2025,Masculino,Em fase,202,0.34,496,40.73
+2025,Masculino,Moderada,259,-1.42,496,52.22
+2025,Masculino,Severa,35,-3.31,496,7.06

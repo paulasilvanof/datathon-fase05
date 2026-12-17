@@ -1,0 +1,32 @@
+ano_referencia,instituicao_gold,nivel_defasagem_gold,quantidade_alunos,total_alunos_grupo,percentual_alunos
+2022,Privada,Moderada,43,108,39.81
+2022,Privada,Em fase,61,108,56.48
+2022,Privada,Severa,4,108,3.7
+2022,Pública,Moderada,530,752,70.48
+2022,Pública,Em fase,198,752,26.33
+2022,Pública,Severa,24,752,3.19
+2023,Concluiu o EM,Em fase,1,7,14.29
+2023,Concluiu o EM,Moderada,6,7,85.71
+2023,Outros,Moderada,2,2,100.0
+2023,Privada,Em fase,146,196,74.49
+2023,Privada,Moderada,50,196,25.51
+2023,Pública,Moderada,480,809,59.33
+2023,Pública,Em fase,315,809,38.94
+2023,Pública,Severa,14,809,1.73
+2024,Concluiu o EM,Moderada,4,7,57.14
+2024,Concluiu o EM,Em fase,3,7,42.86
+2024,Privada,Em fase,200,222,90.09
+2024,Privada,Moderada,22,222,9.91
+2024,Pública,Severa,3,913,0.33
+2024,Pública,Em fase,405,913,44.36
+2024,Pública,Moderada,505,913,55.31
+2024,Sem informação,Em fase,1,1,100.0
+2024,Universitário/Formado,Em fase,13,13,100.0
+2025,Concluiu o EM,Em fase,4,4,100.0
+2025,Privada,Moderada,32,150,21.33
+2025,Privada,Em fase,117,150,78.0
+2025,Privada,Severa,1,150,0.67
+2025,Pública,Moderada,511,907,56.34
+2025,Pública,Severa,73,907,8.05
+2025,Pública,Em fase,323,907,35.61
+2025,Sem informação,Em fase,1,1,100.0
